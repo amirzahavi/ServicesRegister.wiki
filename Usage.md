@@ -36,7 +36,9 @@ In the startup class you can use the default behavior of the auto services regis
 This line of code will scan all the assemblies and the referenced assemblies of the entry point assembly, and search for the marked components.
 
 Other way is to use the option configuration object an override behavior.
+
 `
+
 public void ConfigureServices(IServiceCollection services)
 {             
     services.RegisterServices(options => {
@@ -44,8 +46,9 @@ public void ConfigureServices(IServiceCollection services)
           options.LoadAllAssemblies = false; //for load only specified assemblies in options.AvailableAssemblies
     });            
 }
+
 `
 
 * AvailableAssemblies - list of full assembly names to scan for components.
 * IgnoreAssemblies - list of full assembly names to ignore.
-* LoadAllAssemblies - boolean property to override the default behavior and serach only the specified assembly in the AvailableAssemblies  list.
+* LoadAllAssemblies - boolean property to override the default behavior and search only the specified assembly in the AvailableAssemblies  list.
