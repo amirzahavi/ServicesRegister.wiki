@@ -38,7 +38,6 @@ This line of code will scan all the assemblies and the referenced assemblies of 
 Other way is to use the option configuration object an override behavior.
 
 `
-
 public void ConfigureServices(IServiceCollection services)
 {             
     services.RegisterServices(options => {
@@ -46,7 +45,6 @@ public void ConfigureServices(IServiceCollection services)
           options.LoadAllAssemblies = false; //for load only specified assemblies in options.AvailableAssemblies
     });            
 }
-
 `
 
 * AvailableAssemblies - list of full assembly names to scan for components.
