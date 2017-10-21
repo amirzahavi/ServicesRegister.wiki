@@ -1,0 +1,4 @@
+Welcome to the ServicesRegister wiki!
+
+ServiceRegister created for automatic services register into the .NET Core Dependency injection system.
+All you have to do is to mark the components you want to register into the DI system by simply put an attribute on the service and call the service registration process.
