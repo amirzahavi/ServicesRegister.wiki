@@ -5,4 +5,4 @@ All you have to do is to mark the components you want to register into the DI sy
 
 For more information and usage go to [Usage](https://github.com/amirzahavi/ServicesRegister/wiki/Usage/)
 
-For code example 
+For code example go to [ServicesRegistration.Test project](https://github.com/amirzahavi/ServicesRegister/tree/master/ServicesRegistration.Test)
